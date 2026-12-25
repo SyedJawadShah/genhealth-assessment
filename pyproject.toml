@@ -6,30 +6,30 @@ readme = "README.md"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "alembic>=1.20.1",
-    "anthropic>=2.6.0",
-    "fastapi>=0.115",
-    "psycopg[binary]>=3.3.8",
-    "pydantic-settings>=2.6",
-    "pypdf>=7.0.0",
-    "python-multipart>=0.0.33",
-    "sqlalchemy>=2.1.8",
-    "uvicorn>=0.32",
+    "anthropic>=2.25.0",
+    "fastapi>=0.168.4",
+    "psycopg[binary]>=3.3.10",
+    "pydantic-settings>=2.16.4",
+    "pypdf>=7.4.2",
+    "python-multipart>=0.0.37",
+    "sqlalchemy>=2.1.10",
+    "uvicorn>=0.58.0",
 ]
 
 [dependency-groups]
 dev = [
-    "httpx2>=2.16.0",
-    "mypy>=1.13",
+    "httpx2>=2.18.1",
+    "mypy>=2.5.0",
     "pillow>=13.0.0",
     "pip-audit>=2.7",
     "pre-commit>=4.0",
     "pytest>=8.3",
     "pytest-cov>=6.0",
-    "ruff>=0.8",
+    "ruff>=0.17.8",
 ]
 
 [build-system]
-requires = ["uv_build>=0.13.7,<0.14"]
+requires = ["uv_build>=0.14.0,<0.15"]
 build-backend = "uv_build"
 
 [tool.uv.build-backend]
